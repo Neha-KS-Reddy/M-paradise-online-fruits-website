@@ -1,0 +1,116 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    M-PARADISE DEPLOYMENT PACKAGE                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📦 PACKAGE LOCATION
+─────────────────────────────────────────────────────────────────
+Complete Code Archive: /app/N/mparadise_complete_code.zip
+Documentation: /app/N/README.md
+Size: ~265 KB (excluding node_modules)
+
+🔐 ADMIN CREDENTIALS
+─────────────────────────────────────────────────────────────────
+Username: adminNeha
+Password: Userpassword
+Access URL: /admin-login
+
+💳 PAYMENT INFORMATION
+─────────────────────────────────────────────────────────────────
+• Cash on Delivery (COD) - Available
+• UPI Payment - Mobile: 91+ 9008573453
+
+✅ FEATURES IMPLEMENTED
+─────────────────────────────────────────────────────────────────
+✓ Premium luxury design with Cormorant Garamond & Inter fonts
+✓ User authentication (JWT-based)
+✓ Separate admin login opposite to user login
+✓ Full CRUD admin dashboard for products
+✓ Order management with status updates
+✓ Product catalog with 8 pre-seeded fruits
+✓ Category filtering (Tropical, Citrus, Berries, Stone Fruits, Exotic)
+✓ Search functionality
+✓ Shopping cart with quantity management
+✓ Checkout with COD and UPI options
+✓ User profile with order history
+✓ Responsive design for all devices
+✓ Glass-morphism effects and premium styling
+
+🎨 DESIGN HIGHLIGHTS
+─────────────────────────────────────────────────────────────────
+• Color Scheme: Warm browns (#8b7355), cream backgrounds
+• Typography: Cormorant Garamond (headings), Inter (body)
+• Style: Luxury premium feel with elegant shadows
+• Layout: Spacious, professional, attention to detail
+
+📊 PRE-LOADED PRODUCTS
+─────────────────────────────────────────────────────────────────
+1. Dragon Fruit - ₹299.99/kg (Exotic)
+2. Japanese Mango - ₹499.99/kg (Tropical)
+3. Persian Lime - ₹149.99/kg (Citrus)
+4. Organic Strawberries - ₹349.99/kg (Berries)
+5. Golden Kiwi - ₹279.99/kg (Exotic)
+6. Pink Guava - ₹199.99/kg (Tropical)
+7. Blood Orange - ₹229.99/kg (Citrus)
+8. Premium Avocado - ₹399.99/kg (Exotic)
+
+🗂️ INCLUDED FILES
+─────────────────────────────────────────────────────────────────
+backend/
+  ├── server.py (Complete FastAPI backend)
+  ├── .env (Environment configuration)
+  └── requirements.txt (Python dependencies)
+
+frontend/
+  ├── src/
+  │   ├── App.js (Main application)
+  │   ├── App.css (Premium styling)
+  │   ├── pages/ (All 9 page components)
+  │   └── components/ui/ (Shadcn UI components)
+  ├── package.json (Node dependencies)
+  └── .env (Frontend configuration)
+
+🚀 QUICK START
+─────────────────────────────────────────────────────────────────
+1. Extract: unzip mparadise_complete_code.zip
+2. Backend: cd backend && pip install -r requirements.txt
+3. Frontend: cd frontend && yarn install
+4. Run Backend: uvicorn server:app --host 0.0.0.0 --port 8001
+5. Run Frontend: yarn start
+6. Access: http://localhost:3000
+
+🔧 ADMIN OPERATIONS AVAILABLE
+─────────────────────────────────────────────────────────────────
+Products Management:
+  • Create new products
+  • Edit existing products
+  • Delete products
+  • Update stock and pricing
+  • Change product categories
+  • Update product images
+
+Orders Management:
+  • View all customer orders
+  • Update order status (pending/processing/shipped/delivered/cancelled)
+  • Delete orders
+  • View customer details
+  • Track payment methods
+  • View delivery addresses
+
+💡 TESTING CREDENTIALS
+─────────────────────────────────────────────────────────────────
+Test User: testuser@example.com / password123
+Admin: adminNeha / Userpassword
+
+📝 NOTES
+─────────────────────────────────────────────────────────────────
+• Database: MongoDB (mparadise_db)
+• Authentication: JWT tokens (7-day expiry)
+• Password Security: Bcrypt hashing
+• API Prefix: /api
+• Frontend Port: 3000
+• Backend Port: 8001
+
+═══════════════════════════════════════════════════════════════════
+Built with ❤️ using FastAPI + React + MongoDB
+Premium Fruits for Premium Lifestyle
+═══════════════════════════════════════════════════════════════════
